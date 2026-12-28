@@ -27,8 +27,8 @@ predictions = model.predict(x_test)
 
 # Display the first image and prediction
 
-plt.imshow(x_test[0], cmap=plt.cm.binary)
+plt.imshow(x_test[5], cmap=plt.cm.binary)
 
-plt.title(f"Predicted: {predictions[0].argmax()}")
+plt.title(f"Predicted: {predictions[5].argmax()}")
 
 plt.show()
